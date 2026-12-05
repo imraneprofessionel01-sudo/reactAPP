@@ -13,6 +13,7 @@ Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
 The page will reload when you make changes.\
 You may also see any lint errors in the console.
+<img width="657" height="135" alt="WhatsApp Image 2026-12-06 at 00 19 02" src="https://github.com/user-attachments/assets/fd960e69-1bd2-4610-a87c-65ecbd2106cf" />
 
 ### `npm test`
 
